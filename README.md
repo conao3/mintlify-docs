@@ -10,6 +10,16 @@ Click the green **Use this template** button at the top of this repo to copy the
 - API reference pages
 - Use of popular components
 
+The screenshots in this README show the starter kit's sample content in a local preview with the light theme.
+
+An API reference page:
+
+<img src="images/api-endpoint.png" width="837" alt="Get Plants API reference page with a cURL request and a response example">
+
+A guide page about code blocks:
+
+<img src="images/code-blocks.png" width="837" alt="Code blocks guide page with a highlighted Java example">
+
 **[Follow the full quickstart guide](https://starter.mintlify.com/quickstart)**
 
 ## AI-assisted writing
@@ -39,6 +49,8 @@ mint dev
 ```
 
 View your local preview at `http://localhost:3000`.
+
+<img src="images/introduction.png" width="837" alt="Introduction page of the starter kit in the local preview">
 
 ## Publishing changes
 
