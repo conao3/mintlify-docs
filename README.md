@@ -1,4 +1,12 @@
-# Mintlify Starter Kit
+<p align="center"><img src="docs/assets/banner.png" alt="Mintlify Starter Kit: A Mintlify docs site template with guide and API reference pages" width="880"></p>
+
+<p align="center"><strong>A Mintlify docs site template with guide and API reference pages</strong></p>
+
+<p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/mintlify-docs" alt="License"></a> <a href="https://github.com/conao3/mintlify-docs/stargazers"><img src="https://img.shields.io/github/stars/conao3/mintlify-docs?style=flat" alt="GitHub stars"></a></p>
+
+<p align="center"><a href="#ai-assisted-writing">AI-assisted writing</a> | <a href="#development">Development</a> | <a href="#publishing-changes">Publishing changes</a> | <a href="#need-help">Need help?</a></p>
+
+<h1>Mintlify Starter Kit</h1>
 
 Use the starter kit to get your docs deployed and ready to customize.
 
